@@ -57,6 +57,15 @@ module.exports = class ScrollerPlugin extends Plugin {
             }
         });
 
+        this.addCommand({
+            id: 'toggle-focus-mode',
+            name: 'Toggle focus mode',
+            callback: async () => {
+                this.settings.enableContentDimming = !this.settings.enableContentDimming;
+                await this.saveSettings();
+            }
+        });
+
         if (this.settings.enableAutoScroll) {
             this.registerEvent(
                 this.app.workspace.on('file-open', (file) => {
