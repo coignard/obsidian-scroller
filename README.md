@@ -29,6 +29,7 @@ Scroller adds two new commands to the command palette. You can assign hotkeys to
 
 -   **`Scroller: Scroll to top`**: Scrolls to the beginning of the current note.
 -   **`Scroller: Scroll to bottom`**: Scrolls to the end of the current note.
+-   **`Scroller: Toggle focus mode`**: Turns dimming on or off without changing the focus area. Assign a shortcut under Settings → Hotkeys.
 
 ### Settings
 
